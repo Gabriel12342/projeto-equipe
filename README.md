@@ -2,5 +2,5 @@
 Atividade de dupla de Git e Github
 
 ## Integrantes
-- Gabriel Alves Faria (@Gabriel12342)
-- Rafael Alves (@rafa16w34)
+- **Aluno A:** [Gabriel Alves Faria](https://github.com/Gabriel12342)
+- **Aluno B:** [Rafael Alves](https://github.com/rafa16w34)
