@@ -1,2 +1,2 @@
-# ATIVIDADE-6---TRABALHO-EM-EQUIPE
+# projeto-equipe
 Atividade  de dupla de Git e Github 
