@@ -1,5 +1,5 @@
 # projeto-equipe
-Atividade de dupla de Git e Github
+Atividade em dupla do curso de Git e Github (CEFET-MG/UFCI-MG)
 
 ## Integrantes
 - **Aluno A:** [Gabriel Alves Faria](https://github.com/Gabriel12342)
